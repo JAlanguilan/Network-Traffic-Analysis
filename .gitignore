@@ -1,0 +1,7 @@
+# Dataset (too large for GitHub - download from https://osf.io/h7zjw/)
+MachineLearningCVE/
+
+# Python / run artefacts
+__pycache__/
+*.pyc
+process.log
